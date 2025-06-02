@@ -14,7 +14,7 @@ export default function ResourcesSection() {
         </div>
         
         <div className="grid md:grid-cols-2 gap-8">
-          <div className="bg-cyber-dark p-8 rounded-xl border border-cyber-gold/20">
+          <div className="bg-cyber-dark p-8 rounded-xl border border-cyber-gold/20 shadow-none">
             <div className="flex items-center mb-6">
               <FileText className="text-cyber-gold w-8 h-8 mr-4" />
               <div>
@@ -26,13 +26,13 @@ export default function ResourcesSection() {
               Step-by-step security audit checklist covering exchanges, wallets, 
               operational security, and emergency procedures.
             </p>
-            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold">
+            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
               <Download className="w-4 h-4 mr-2" />
               Download PDF (2.1 MB)
             </Button>
           </div>
           
-          <div className="bg-cyber-dark p-8 rounded-xl border border-cyber-gold/20">
+          <div className="bg-cyber-dark p-8 rounded-xl border border-cyber-gold/20 shadow-none">
             <div className="flex items-center mb-6">
               <Shield className="text-cyber-gold w-8 h-8 mr-4" />
               <div>
@@ -44,7 +44,7 @@ export default function ResourcesSection() {
               Real examples of phishing attempts, social engineering tactics, 
               and red flags to watch for in the crypto space.
             </p>
-            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold">
+            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
               <Download className="w-4 h-4 mr-2" />
               Download PDF (1.8 MB)
             </Button>
@@ -65,7 +65,7 @@ export default function ResourcesSection() {
                 placeholder="Enter your email"
                 className="flex-1 bg-cyber-dark border-cyber-steel text-white placeholder-gray-400 focus:border-cyber-gold"
               />
-              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold">
+              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
                 Subscribe
               </Button>
             </div>
