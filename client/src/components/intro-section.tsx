@@ -8,7 +8,7 @@ export default function IntroSection() {
               What is Crypto Operational Security?
             </h2>
             <p className="text-lg text-gray-300 mb-6 leading-relaxed">
-              Crypto isn't risky. <span className="text-cyber-gold font-semibold">Poor OPSEC is.</span> 
+              <span className="text-cyber-gold font-semibold block mb-2">Crypto isn't risky. Poor OPSEC is!</span>
               Operational Security (OPSEC) in crypto means protecting your digital assets through 
               systematic security practices, threat awareness, and proper tool usage.
             </p>
