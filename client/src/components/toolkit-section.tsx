@@ -1,4 +1,4 @@
-import { Lock, Shield, Globe, Monitor, Cpu, Rocket } from "lucide-react";
+import { Lock, Shield, Globe, Monitor, HardDrive, Rocket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function ToolkitSection() {
@@ -68,7 +68,7 @@ export default function ToolkitSection() {
           {/* Hardware */}
           <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20 shadow-none">
             <div className="text-center mb-4">
-              <Cpu className="w-12 h-12 text-cyber-gold mb-3 mx-auto" />
+              <HardDrive className="w-12 h-12 text-cyber-gold mb-3 mx-auto" />
               <h3 className="font-orbitron text-lg font-bold text-white">Hardware Security</h3>
             </div>
             <ul className="text-sm text-gray-300 space-y-2">
