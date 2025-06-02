@@ -26,7 +26,7 @@ export default function HeroSection() {
           <Shield className="w-20 h-20 text-cyber-gold mx-auto" />
         </div>
         
-        <h1 className="font-orbitron text-4xl md:text-6xl lg:text-7xl font-black mb-6 text-shadow">
+        <h1 className="font-orbitron text-4xl md:text-6xl lg:text-7xl font-black mb-6">
           Secure Your Crypto Life.
           <span className="text-cyber-gold block">Start Here.</span>
         </h1>
