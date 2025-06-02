@@ -25,12 +25,12 @@
   --radius: 0.5rem;
   
   /* Custom cyberpunk colors */
-  --cyber-dark: 218 50% 8%;
-  --cyber-slate: 218 35% 15%;
-  --cyber-gray: 218 30% 22%;
-  --cyber-steel: 218 25% 60%;
-  --cyber-gold: 47 88% 48%;
-  --cyber-gold-dark: 45 85% 42%;
+  --cyber-dark: 210 65% 6%;
+  --cyber-slate: 210 55% 12%;
+  --cyber-gray: 210 45% 18%;
+  --cyber-steel: 210 35% 55%;
+  --cyber-gold: 47 75% 45%;
+  --cyber-gold-dark: 45 70% 38%;
 }
 
 .dark {
