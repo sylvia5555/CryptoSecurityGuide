@@ -38,7 +38,7 @@ export default function HeroSection() {
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button 
             onClick={() => scrollToSection('journey')}
-            className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold px-8 py-4 rounded-lg transition-all duration-300 cyber-glow hover:scale-105"
+            className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105 shadow-none"
           >
             <Rocket className="w-5 h-5 mr-2" />
             Start Your Security Journey
@@ -47,7 +47,7 @@ export default function HeroSection() {
           <Button 
             variant="outline"
             onClick={() => scrollToSection('resources')}
-            className="border-2 border-cyber-gold text-cyber-gold hover:bg-cyber-gold hover:text-cyber-dark font-semibold px-8 py-4 rounded-lg transition-all duration-300"
+            className="border-2 border-cyber-gold text-cyber-gold hover:bg-cyber-gold hover:text-cyber-dark font-semibold px-8 py-4 rounded-lg transition-all duration-300 bg-transparent backdrop-blur-sm shadow-none"
           >
             <Download className="w-5 h-5 mr-2" />
             Download Security Checklist

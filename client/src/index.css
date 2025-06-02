@@ -25,12 +25,12 @@
   --radius: 0.5rem;
   
   /* Custom cyberpunk colors */
-  --cyber-dark: 240 71% 5%;
-  --cyber-slate: 215 28% 17%;
-  --cyber-gray: 215 25% 27%;
-  --cyber-steel: 215 20% 65%;
-  --cyber-gold: 47 96% 53%;
-  --cyber-gold-dark: 45 93% 47%;
+  --cyber-dark: 218 50% 8%;
+  --cyber-slate: 218 35% 15%;
+  --cyber-gray: 218 30% 22%;
+  --cyber-steel: 218 25% 60%;
+  --cyber-gold: 47 88% 48%;
+  --cyber-gold-dark: 45 85% 42%;
 }
 
 .dark {
@@ -75,17 +75,17 @@
 @layer components {
   .cyber-grid {
     background-image: 
-      linear-gradient(rgba(250, 204, 21, 0.1) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(250, 204, 21, 0.1) 1px, transparent 1px);
+      linear-gradient(rgba(250, 204, 21, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(250, 204, 21, 0.08) 1px, transparent 1px);
     background-size: 50px 50px;
   }
   
   .cyber-glow {
-    box-shadow: 0 0 20px rgba(250, 204, 21, 0.3);
+    box-shadow: 0 0 15px rgba(250, 204, 21, 0.2);
   }
   
   .text-shadow {
-    text-shadow: 0 0 10px rgba(250, 204, 21, 0.5);
+    text-shadow: 0 0 8px rgba(250, 204, 21, 0.4);
   }
   
   .text-cyber-dark {
@@ -162,8 +162,8 @@
 }
 
 @keyframes glow {
-  0% { box-shadow: 0 0 5px #facc15, 0 0 10px #facc15, 0 0 15px #facc15; }
-  100% { box-shadow: 0 0 10px #facc15, 0 0 20px #facc15, 0 0 30px #facc15; }
+  0% { box-shadow: 0 0 3px #d4af37, 0 0 6px #d4af37, 0 0 9px #d4af37; }
+  100% { box-shadow: 0 0 6px #d4af37, 0 0 12px #d4af37, 0 0 18px #d4af37; }
 }
 
 @keyframes float {

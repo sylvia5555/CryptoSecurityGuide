@@ -47,7 +47,7 @@ export default function JourneySection() {
                 </li>
               </ul>
               
-              <Button className="mt-6 bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold">
+              <Button className="mt-6 bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
                 <Download className="w-4 h-4 mr-2" />
                 Download Exchange Audit Checklist
               </Button>
@@ -108,7 +108,7 @@ export default function JourneySection() {
                 </div>
               </div>
               
-              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold">
+              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
                 <List className="w-4 h-4 mr-2" />
                 Hot Wallet Setup Guide
               </Button>
@@ -150,7 +150,7 @@ export default function JourneySection() {
                 </div>
               </div>
               
-              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold">
+              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
                 <Download className="w-4 h-4 mr-2" />
                 Cold Storage Setup Guide
               </Button>
@@ -214,7 +214,7 @@ export default function JourneySection() {
                 </div>
               </div>
               
-              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold">
+              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
                 <Shield className="w-4 h-4 mr-2" />
                 Download Scam Cheat Sheet
               </Button>

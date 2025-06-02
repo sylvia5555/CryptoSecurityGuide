@@ -14,7 +14,7 @@ export default function ToolkitSection() {
         
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {/* Password Managers */}
-          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20">
+          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20 shadow-none">
             <div className="text-center mb-4">
               <Lock className="w-12 h-12 text-cyber-gold mb-3 mx-auto" />
               <h3 className="font-orbitron text-lg font-bold text-white">Password Managers</h3>
@@ -27,7 +27,7 @@ export default function ToolkitSection() {
           </div>
           
           {/* 2FA Apps */}
-          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20">
+          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20 shadow-none">
             <div className="text-center mb-4">
               <Shield className="w-12 h-12 text-cyber-gold mb-3 mx-auto" />
               <h3 className="font-orbitron text-lg font-bold text-white">2FA Apps</h3>
@@ -40,7 +40,7 @@ export default function ToolkitSection() {
           </div>
           
           {/* VPN Services */}
-          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20">
+          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20 shadow-none">
             <div className="text-center mb-4">
               <Globe className="w-12 h-12 text-cyber-gold mb-3 mx-auto" />
               <h3 className="font-orbitron text-lg font-bold text-white">VPN Services</h3>
@@ -53,7 +53,7 @@ export default function ToolkitSection() {
           </div>
           
           {/* Secure OS */}
-          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20">
+          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20 shadow-none">
             <div className="text-center mb-4">
               <Monitor className="w-12 h-12 text-cyber-gold mb-3 mx-auto" />
               <h3 className="font-orbitron text-lg font-bold text-white">Secure Operating Systems</h3>
@@ -66,7 +66,7 @@ export default function ToolkitSection() {
           </div>
           
           {/* Hardware */}
-          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20">
+          <div className="bg-cyber-slate p-6 rounded-xl border border-cyber-gold/20 shadow-none">
             <div className="text-center mb-4">
               <Cpu className="w-12 h-12 text-cyber-gold mb-3 mx-auto" />
               <h3 className="font-orbitron text-lg font-bold text-white">Hardware Security</h3>
@@ -79,7 +79,7 @@ export default function ToolkitSection() {
           </div>
           
           {/* Coming Soon */}
-          <div className="bg-gradient-to-br from-cyber-gold/10 to-cyber-gold/5 p-6 rounded-xl border border-cyber-gold/50">
+          <div className="bg-gradient-to-br from-cyber-gold/10 to-cyber-gold/5 p-6 rounded-xl border border-cyber-gold/50 shadow-none">
             <div className="text-center mb-4">
               <Rocket className="w-12 h-12 text-cyber-gold mb-3 mx-auto" />
               <h3 className="font-orbitron text-lg font-bold text-cyber-gold">CryptoOpsec Tools</h3>
@@ -87,7 +87,7 @@ export default function ToolkitSection() {
             <p className="text-sm text-gray-300 text-center mb-4">
               Exclusive security tools coming soon. Join our waitlist for early access.
             </p>
-            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold">
+            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
               Join Waitlist
             </Button>
           </div>

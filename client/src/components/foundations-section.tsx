@@ -13,7 +13,7 @@ export default function FoundationsSection() {
         
         <div className="grid md:grid-cols-3 gap-8">
           {/* Blockchain Basics */}
-          <div className="bg-cyber-slate p-8 rounded-xl border border-cyber-gold/20 hover:border-cyber-gold/50 transition-all duration-300">
+          <div className="bg-cyber-slate p-8 rounded-xl border border-cyber-gold/20 hover:border-cyber-gold/40 transition-all duration-300 shadow-none">
             <div className="text-center mb-6">
               <GitBranch className="w-12 h-12 text-cyber-gold mb-4 mx-auto" />
               <h3 className="font-orbitron text-xl font-bold text-white">Blockchain Basics</h3>
@@ -25,7 +25,7 @@ export default function FoundationsSection() {
           </div>
           
           {/* Wallets & Keys */}
-          <div className="bg-cyber-slate p-8 rounded-xl border border-cyber-gold/20 hover:border-cyber-gold/50 transition-all duration-300">
+          <div className="bg-cyber-slate p-8 rounded-xl border border-cyber-gold/20 hover:border-cyber-gold/40 transition-all duration-300 shadow-none">
             <div className="text-center mb-6">
               <Key className="w-12 h-12 text-cyber-gold mb-4 mx-auto" />
               <h3 className="font-orbitron text-xl font-bold text-white">Wallets & Keys</h3>
@@ -37,7 +37,7 @@ export default function FoundationsSection() {
           </div>
           
           {/* Threat Landscape */}
-          <div className="bg-cyber-slate p-8 rounded-xl border border-cyber-gold/20 hover:border-cyber-gold/50 transition-all duration-300">
+          <div className="bg-cyber-slate p-8 rounded-xl border border-cyber-gold/20 hover:border-cyber-gold/40 transition-all duration-300 shadow-none">
             <div className="text-center mb-6">
               <AlertTriangle className="w-12 h-12 text-cyber-gold mb-4 mx-auto" />
               <h3 className="font-orbitron text-xl font-bold text-white">Threat Landscape</h3>
