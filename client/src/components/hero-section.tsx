@@ -32,7 +32,7 @@ export default function HeroSection() {
         </h1>
         
         <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
-          The complete operational security guide for Web3, DeFi, and self-custody users.
+          The complete best practices guide to <em><strong>Not</strong></em> losing your crypto !
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
