@@ -30,15 +30,7 @@ export default function Footer() {
             </ul>
           </div>
           
-          <div>
-            <h4 className="font-orbitron font-bold text-white mb-4">Legal</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><a href="#" className="hover:text-cyber-gold transition-colors">Privacy Policy</a></li>
-              <li><a href="#" className="hover:text-cyber-gold transition-colors">Terms of Service</a></li>
-              <li><a href="#" className="hover:text-cyber-gold transition-colors">Disclaimer</a></li>
-              <li><a href="#" className="hover:text-cyber-gold transition-colors">Contact</a></li>
-            </ul>
-          </div>
+
         </div>
         
         <div className="border-t border-cyber-steel mt-8 pt-8 text-center">
