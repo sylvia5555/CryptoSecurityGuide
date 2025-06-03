@@ -26,9 +26,11 @@ export default function ResourcesSection() {
               Step-by-step security audit checklist covering exchanges, wallets, 
               operational security, and emergency procedures.
             </p>
-            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-              <Download className="w-4 h-4 mr-2" />
-              Download PDF (2.1 MB)
+            <Button asChild className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
+              <a href="/downloads/CryptoOPSEC_50_Point_Security_Checklist.pdf" download>
+                <Download className="w-4 h-4 mr-2" />
+                Download PDF (2.1 MB)
+              </a>
             </Button>
           </div>
           
