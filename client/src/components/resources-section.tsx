@@ -46,7 +46,7 @@ export default function ResourcesSection() {
             </p>
             <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
               <Download className="w-4 h-4 mr-2" />
-              Download PDF (1.8 MB)
+              Download Threat Detection Guide (1.8 MB)
             </Button>
           </div>
         </div>
