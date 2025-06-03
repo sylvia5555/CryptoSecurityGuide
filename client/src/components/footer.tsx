@@ -15,7 +15,9 @@ export default function Footer() {
               Your financial sovereignty depends on your security practices.
             </p>
             <div className="flex space-x-4">
-              <SiX className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
+              <a href="https://x.com/cryptoopseccom" target="_blank" rel="noopener noreferrer">
+                <SiX className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
+              </a>
               <MessageCircle className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
             </div>
           </div>
