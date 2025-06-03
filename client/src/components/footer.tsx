@@ -1,4 +1,5 @@
-import { Twitter, Github, MessageCircle } from "lucide-react";
+import { MessageCircle } from "lucide-react";
+import { SiX } from "react-icons/si";
 
 export default function Footer() {
   return (
@@ -14,8 +15,7 @@ export default function Footer() {
               Your financial sovereignty depends on your security practices.
             </p>
             <div className="flex space-x-4">
-              <Twitter className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
-              <Github className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
+              <SiX className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
               <MessageCircle className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
             </div>
           </div>
