@@ -47,9 +47,11 @@ export default function JourneySection() {
                 </li>
               </ul>
               
-              <Button className="mt-6 bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-                <Download className="w-4 h-4 mr-2" />
-                Download Exchange Audit Checklist
+              <Button asChild className="mt-6 bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
+                <a href="/downloads/CryptoOPSEC_Crypto_Exchange_Security_Checklist.pdf" download>
+                  <Download className="w-4 h-4 mr-2" />
+                  Download Exchange Audit Checklist
+                </a>
               </Button>
             </div>
             <div>

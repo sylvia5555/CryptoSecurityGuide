@@ -46,11 +46,13 @@ export default function HeroSection() {
           
           <Button 
             variant="outline"
-            onClick={() => scrollToSection('resources')}
+            asChild
             className="border-2 border-cyber-gold text-cyber-gold hover:bg-cyber-gold hover:text-cyber-dark font-semibold px-8 py-4 rounded-lg transition-all duration-300 bg-transparent backdrop-blur-sm shadow-none"
           >
-            <Download className="w-4 h-4 mr-2" />
-            Download Security Checklist
+            <a href="/downloads/CryptoOPSEC_50_Point_Security_Checklist.pdf" download>
+              <Download className="w-4 h-4 mr-2" />
+              Download Security Checklist
+            </a>
           </Button>
         </div>
         

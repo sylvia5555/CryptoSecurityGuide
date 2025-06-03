@@ -97,9 +97,11 @@ export default function FoundationsSection() {
         
         {/* Core Concepts Guide Download */}
         <div className="mt-16 text-center">
-          <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold px-8 py-4 rounded-lg shadow-none">
-            <Download className="w-4 h-4 mr-2" />
-            Download Core Concepts Guide
+          <Button asChild className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold px-8 py-4 rounded-lg shadow-none">
+            <a href="/downloads/CryptoOPSEC_Crypto_Fundamentals_Guide.pdf" download>
+              <Download className="w-4 h-4 mr-2" />
+              Download Core Concepts Guide
+            </a>
           </Button>
           <p className="text-gray-400 text-sm mt-2">Essential foundations for crypto security (PDF, 1.5 MB)</p>
         </div>
