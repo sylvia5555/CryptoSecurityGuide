@@ -109,7 +109,7 @@ export default function JourneySection() {
               </div>
               
               <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-                <List className="w-4 h-4 mr-2" />
+                <Download className="w-4 h-4 mr-2" />
                 Hot Wallet Setup Guide
               </Button>
             </div>
@@ -240,7 +240,7 @@ export default function JourneySection() {
               </div>
               
               <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-                <Shield className="w-4 h-4 mr-2" />
+                <Download className="w-4 h-4 mr-2" />
                 Download Scam Cheat Sheet
               </Button>
             </div>
