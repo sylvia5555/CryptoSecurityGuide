@@ -20,9 +20,9 @@ export default function ToolkitSection() {
               <h3 className="font-orbitron text-lg font-bold text-white">Password Managers</h3>
             </div>
             <ul className="text-sm text-gray-300 space-y-2">
-              <li>• Bitwarden (Open source)</li>
-              <li>• 1Password</li>
-              <li>• KeePass (Local storage)</li>
+              <li>• <a href="https://bitwarden.com" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Bitwarden</a> (Open source)</li>
+              <li>• <a href="https://1password.com" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">1Password</a></li>
+              <li>• <a href="https://keepass.info" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">KeePass</a> (Local storage)</li>
             </ul>
           </div>
           
@@ -33,9 +33,9 @@ export default function ToolkitSection() {
               <h3 className="font-orbitron text-lg font-bold text-white">2FA Apps</h3>
             </div>
             <ul className="text-sm text-gray-300 space-y-2">
-              <li>• Authy</li>
-              <li>• Google Authenticator</li>
-              <li>• Hardware keys (YubiKey)</li>
+              <li>• <a href="https://authy.com" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Authy</a></li>
+              <li>• <a href="https://support.google.com/accounts/answer/1066447" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Google Authenticator</a></li>
+              <li>• Hardware keys (<a href="https://www.yubico.com" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">YubiKey</a>)</li>
             </ul>
           </div>
           
@@ -46,9 +46,9 @@ export default function ToolkitSection() {
               <h3 className="font-orbitron text-lg font-bold text-white">VPN Services</h3>
             </div>
             <ul className="text-sm text-gray-300 space-y-2">
-              <li>• ProtonVPN</li>
-              <li>• Mullvad</li>
-              <li>• NordVPN</li>
+              <li>• <a href="https://protonvpn.com" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">ProtonVPN</a></li>
+              <li>• <a href="https://mullvad.net" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Mullvad</a></li>
+              <li>• <a href="https://nordvpn.com" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">NordVPN</a></li>
             </ul>
           </div>
           
@@ -59,9 +59,9 @@ export default function ToolkitSection() {
               <h3 className="font-orbitron text-lg font-bold text-white">Secure Operating Systems</h3>
             </div>
             <ul className="text-sm text-gray-300 space-y-2">
-              <li>• Qubes OS</li>
-              <li>• Tails</li>
-              <li>• GrapheneOS (Mobile)</li>
+              <li>• <a href="https://www.qubes-os.org" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Qubes OS</a></li>
+              <li>• <a href="https://tails.boum.org" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Tails</a></li>
+              <li>• <a href="https://grapheneos.org" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">GrapheneOS</a> (Mobile)</li>
             </ul>
           </div>
           
@@ -72,9 +72,9 @@ export default function ToolkitSection() {
               <h3 className="font-orbitron text-lg font-bold text-white">Hardware Security</h3>
             </div>
             <ul className="text-sm text-gray-300 space-y-2">
-              <li>• Ledger Nano S/X</li>
-              <li>• Trezor Model T</li>
-              <li>• Coldcard</li>
+              <li>• <a href="https://www.ledger.com" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Ledger Nano S/X</a></li>
+              <li>• <a href="https://trezor.io" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Trezor Model T</a></li>
+              <li>• <a href="https://coldcard.com" target="_blank" rel="noopener noreferrer" className="text-cyber-gold hover:text-cyber-gold-dark transition-colors">Coldcard</a></li>
             </ul>
           </div>
           
