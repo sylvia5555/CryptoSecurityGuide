@@ -49,7 +49,7 @@ export default function HeroSection() {
             asChild
             className="border-2 border-cyber-gold text-cyber-gold hover:bg-cyber-gold hover:text-cyber-dark font-semibold px-8 py-4 rounded-lg transition-all duration-300 bg-transparent backdrop-blur-sm shadow-none"
           >
-            <a href="/downloads/CryptoOPSEC_50_Point_Security_Checklist.pdf" download>
+            <a href="/downloads/CryptoOPSEC_Crypto_Security_Checklist.pdf" download>
               <Download className="w-4 h-4 mr-2" />
               Download Security Checklist
             </a>
