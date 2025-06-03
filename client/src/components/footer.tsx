@@ -20,15 +20,7 @@ export default function Footer() {
             </div>
           </div>
           
-          <div>
-            <h4 className="font-orbitron font-bold text-white mb-4">Resources</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><a href="#" className="hover:text-cyber-gold transition-colors">Security Checklist</a></li>
-              <li><a href="#" className="hover:text-cyber-gold transition-colors">Scam Guide</a></li>
-              <li><a href="#" className="hover:text-cyber-gold transition-colors">Tool Reviews</a></li>
-              <li><a href="#" className="hover:text-cyber-gold transition-colors">Blog</a></li>
-            </ul>
-          </div>
+
           
 
         </div>
