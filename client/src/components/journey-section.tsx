@@ -168,7 +168,7 @@ export default function JourneySection() {
               
               <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
                 <Download className="w-4 h-4 mr-2" />
-                Cold Storage Setup Guide
+                Download Cold Storage Setup Guide
               </Button>
             </div>
             <div>
