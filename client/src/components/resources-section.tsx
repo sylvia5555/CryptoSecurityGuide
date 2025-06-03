@@ -44,9 +44,11 @@ export default function ResourcesSection() {
               Real examples of phishing attempts, social engineering tactics, 
               and red flags to watch for in the crypto space.
             </p>
-            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-              <Download className="w-4 h-4 mr-2" />
-              Download Threat Detection Guide (1.8 MB)
+            <Button asChild className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
+              <a href="/downloads/CryptoOPSEC_Scam_Detection_Guide.pdf" download>
+                <Download className="w-4 h-4 mr-2" />
+                Download Threat Detection Guide (1.8 MB)
+              </a>
             </Button>
           </div>
         </div>

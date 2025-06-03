@@ -110,9 +110,11 @@ export default function JourneySection() {
                 </div>
               </div>
               
-              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-                <Download className="w-4 h-4 mr-2" />
-                Download Hot Wallet Setup Guide
+              <Button asChild className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
+                <a href="/downloads/CryptoOPSEC_Hot_Wallet_Guide.pdf" download>
+                  <Download className="w-4 h-4 mr-2" />
+                  Download Hot Wallet Setup Guide
+                </a>
               </Button>
             </div>
           </div>
@@ -168,9 +170,11 @@ export default function JourneySection() {
                 </div>
               </div>
               
-              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-                <Download className="w-4 h-4 mr-2" />
-                Download Cold Storage Setup Guide
+              <Button asChild className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
+                <a href="/downloads/CrytoOPSEC_Cold_Wallet_Guide.pdf" download>
+                  <Download className="w-4 h-4 mr-2" />
+                  Download Cold Storage Setup Guide
+                </a>
               </Button>
             </div>
             <div>
@@ -241,9 +245,11 @@ export default function JourneySection() {
                 </div>
               </div>
               
-              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-                <Download className="w-4 h-4 mr-2" />
-                Download Scam Cheat Sheet
+              <Button asChild className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
+                <a href="/downloads/CryptoOPSEC_Crypto_Scam_Cheat_Sheet.pdf" download>
+                  <Download className="w-4 h-4 mr-2" />
+                  Download Scam Cheat Sheet
+                </a>
               </Button>
             </div>
           </div>
