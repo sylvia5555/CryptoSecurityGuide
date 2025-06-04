@@ -1,5 +1,4 @@
-import { MessageCircle } from "lucide-react";
-import { SiX } from "react-icons/si";
+import { SiX, SiTelegram } from "react-icons/si";
 
 export default function Footer() {
   return (
@@ -18,7 +17,9 @@ export default function Footer() {
               <a href="https://x.com/cryptoopseccom" target="_blank" rel="noopener noreferrer">
                 <SiX className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
               </a>
-              <MessageCircle className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
+              <a href="https://t.me/cryptoopseccom" target="_blank" rel="noopener noreferrer">
+                <SiTelegram className="w-6 h-6 text-cyber-steel hover:text-cyber-gold cursor-pointer transition-colors" />
+              </a>
             </div>
           </div>
           
@@ -29,7 +30,7 @@ export default function Footer() {
         
         <div className="border-t border-cyber-steel mt-8 pt-8 text-center">
           <p className="text-gray-400">
-            © 2024 CryptoOpsec.com. Educational content only. Not financial advice. 
+            © 2025 CryptoOpsec.com. Educational content only. Not financial advice. 
             <span className="text-cyber-gold"> Stay safe out there.</span>
           </p>
         </div>
