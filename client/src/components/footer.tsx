@@ -23,23 +23,7 @@ export default function Footer() {
             </div>
           </div>
           
-          <div>
-            <h4 className="font-orbitron text-cyber-gold mb-4">Resources</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><a href="#foundations" className="hover:text-cyber-gold transition-colors">Security Foundations</a></li>
-              <li><a href="#toolkit" className="hover:text-cyber-gold transition-colors">Security Toolkit</a></li>
-              <li><a href="#guides" className="hover:text-cyber-gold transition-colors">PDF Guides</a></li>
-            </ul>
-          </div>
-          
-          <div>
-            <h4 className="font-orbitron text-cyber-gold mb-4">Learning</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><a href="#journey" className="hover:text-cyber-gold transition-colors">Security Journey</a></li>
-              <li><a href="#assessment" className="hover:text-cyber-gold transition-colors">Risk Assessment</a></li>
-              <li><a href="#best-practices" className="hover:text-cyber-gold transition-colors">Best Practices</a></li>
-            </ul>
-          </div>
+
 
         </div>
         
