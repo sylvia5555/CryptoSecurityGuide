@@ -85,10 +85,12 @@ export default function ToolkitSection() {
               <h3 className="font-orbitron text-lg font-bold text-cyber-gold">CryptoOpsec Tools</h3>
             </div>
             <p className="text-sm text-gray-300 text-center mb-4">
-              Exclusive security tools coming soon. Join our waitlist for early access.
+              Exclusive security tools coming soon. Join our Telegram channel for early access.
             </p>
-            <Button className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-              Join Waitlist
+            <Button asChild className="w-full bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
+              <a href="https://t.me/cryptoopseccom" target="_blank" rel="noopener noreferrer">
+                Join Telegram Channel
+              </a>
             </Button>
           </div>
         </div>
