@@ -35,10 +35,10 @@ export default function HeroSection() {
           The complete best practices guide to <em><strong>Not</strong></em> losing your crypto !
         </p>
         
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-full">
           <Button 
             onClick={() => scrollToSection('journey')}
-            className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105 shadow-none"
+            className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold px-6 sm:px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105 shadow-none w-full sm:w-auto"
           >
             <Rocket className="w-5 h-5 mr-2" />
             Start Your Security Journey
@@ -47,7 +47,7 @@ export default function HeroSection() {
           <Button 
             variant="outline"
             asChild
-            className="border-2 border-cyber-gold text-cyber-gold hover:bg-cyber-gold hover:text-cyber-dark font-semibold px-8 py-4 rounded-lg transition-all duration-300 bg-transparent backdrop-blur-sm shadow-none"
+            className="border-2 border-cyber-gold text-cyber-gold hover:bg-cyber-gold hover:text-cyber-dark font-semibold px-6 sm:px-8 py-4 rounded-lg transition-all duration-300 bg-transparent backdrop-blur-sm shadow-none w-full sm:w-auto"
           >
             <a href="/downloads/CryptoOPSEC_Crypto_Security_Checklist.pdf" download>
               <Download className="w-4 h-4 mr-2" />
