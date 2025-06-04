@@ -103,7 +103,7 @@ export default function FoundationsSection() {
               Download Core Concepts Guide
             </a>
           </Button>
-          <p className="text-gray-400 text-sm mt-2">Essential foundations for crypto security (PDF, 1.5 MB)</p>
+          <p className="text-gray-400 text-sm mt-2">Essential foundations for crypto security (PDF, 42 KB)</p>
         </div>
       </div>
     </section>
