@@ -55,24 +55,19 @@ export default function ResourcesSection() {
           </div>
         </div>
         
-        {/* Newsletter Signup */}
+        {/* Follow on X */}
         <div className="mt-16 bg-gradient-to-r from-cyber-gold/10 to-cyber-gold/5 p-8 rounded-xl border border-cyber-gold/30">
           <div className="text-center">
             <h3 className="font-orbitron text-2xl font-bold text-white mb-4">Stay Updated</h3>
             <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
               Get the latest security alerts, tool recommendations, and threat intelligence 
-              delivered to your inbox.
+              by following us on X (formerly Twitter).
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
-              <Input 
-                type="email" 
-                placeholder="Enter your email"
-                className="flex-1 bg-cyber-dark border-cyber-steel text-white placeholder-gray-400 focus:border-cyber-gold"
-              />
-              <Button className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none">
-                Subscribe
-              </Button>
-            </div>
+            <Button asChild className="bg-cyber-gold hover:bg-cyber-gold-dark text-cyber-dark font-semibold shadow-none px-8 py-3">
+              <a href="https://x.com/cryptoopseccom" target="_blank" rel="noopener noreferrer">
+                Follow on X
+              </a>
+            </Button>
           </div>
         </div>
       </div>
